@@ -1,0 +1,184 @@
+[
+  {
+    "pmid": "43098972",
+    "title": "Prognostic sialoglycan signature in gastric cancer highlights CEACAM5 as a candidate biomarker of tumour aggressiveness.",
+    "abstract": "BACKGROUND: Aberrant sialoglycosylation is a hallmark of gastric cancer (GC) and has been implicated in tumour progression, immune evasion and metastasis. Among the most clinically relevant sialoglycans are sialyl-Tn (sTn) and sialyl-Lewis a (sLeA), yet their prognostic value, molecular context and functional protein carriers remain incompletely understood.\nMETHODS: Here, we analysed sTn and sLeA ...",
+    "journal": "Clinical and translational medicine",
+    "journalAbbrev": "Clin Transl Med",
+    "issn": "2001-1326",
+    "volume": "16",
+    "issue": "12",
+    "pages": null,
+    "publicationDate": "2026-12",
+    "electronicDate": null,
+    "addedToPubMed": "2026-11-26",
+    "authors": [
+      "Dylan Ferreira",
+      "Beatriz Marinho-Santos",
+      "Martina Dourado-Gonçalves",
+      "Eduardo Ferreira",
+      "Elisabete Fernandes",
+      "Lorena Diéguez",
+      "Roberto Pinto",
+      "Lisandra Cruz",
+      "Luís Pedro Afonso",
+      "Andreia Peixoto",
+      "Lúcio Lara Santos",
+      "José Alexandre Ferreira"
+    ],
+    "authorCount": 12,
+    "firstAuthor": "Dylan Ferreira",
+    "lastAuthor": "José Alexandre Ferreira",
+    "affiliations": [
+      "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+      "School of Medicine and Biomedical Sciences of University Fernando Pessoa, Porto, Portugal.",
+      "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal.",
+      "International Iberian Nanotechnology Laboratory, Braga, Portugal.",
+      "RUBYnanomed Lda, Braga, Portugal.",
+      "Department of Pathology, Portuguese Oncology Institute of Porto, Porto, Portugal.",
+      "i3S-Instituto de Investigação e Inovação em Saúde, Universidade do Porto, Porto, Portugal.",
+      "Department of Surgical Oncology, Portuguese Oncology Institute of Porto, Porto, Portugal.",
+      "GlycoMatters Biotech, Espinho, Portugal."
+    ],
+    "publicationTypes": [
+      "Journal Article"
+    ],
+    "meshTerms": [],
+    "keywords": [
+      "CEACAM5",
+      "cancer glycobiology",
+      "glycoproteomics",
+      "precision medicine",
+      "sialylation"
+    ],
+    "grantAgencies": [
+      "Research Center of the Portuguese Oncology Institute of Porto",
+      "Portuguese Foundation for Science and Technology (FCT)",
+      "Ministry of Education, Science and Innovation",
+      "European Regional Development Fund (ERDF)"
+    ],
+    "language": "eng",
+    "country": "United States",
+    "doi": "10.1002/ctm2.70777",
+    "pmcId": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098972/",
+    "doiUrl": "https://doi.org/10.1002/ctm2.70777",
+    "pmcUrl": null,
+    "query": "crispr"
+  },
+  {
+    "pmid": "43098924",
+    "title": "[Research progress in the synthesis pathway, key enzymes, and chassis of 2'-fucosyllactose].",
+    "abstract": "2'-fucosyllactose (2'-FL), the most abundant oligosaccharide in human milk, plays critical roles in modulating the gut microbiota and immune development, offering broad application prospects in infant formula. Currently, microbial synthesis represents the primary route for industrial-scale 2'-FL production. This review systematically summarizes the optimization strategies for 2'-FL synthesis from ...",
+    "journal": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+    "journalAbbrev": "Sheng Wu Gong Cheng Xue Bao",
+    "issn": "1872-2075",
+    "volume": "42",
+    "issue": "11",
+    "pages": "5116-5128",
+    "publicationDate": "2026-11-25",
+    "electronicDate": null,
+    "addedToPubMed": "2026-11-26",
+    "authors": [
+      "Wen Wei",
+      "Xue Sun",
+      "Qinggang Li",
+      "Fuping Lu"
+    ],
+    "authorCount": 4,
+    "firstAuthor": "Wen Wei",
+    "lastAuthor": "Fuping Lu",
+    "affiliations": [
+      "School of Biological Engineering, Tianjin University of Science & Technology, Tianjin 300457, China.",
+      "School of Biological Engineering, Tianjin University of Science & Technology, Tianjin 300457, China.."
+    ],
+    "publicationTypes": [
+      "English Abstract",
+      "Journal Article"
+    ],
+    "meshTerms": [],
+    "keywords": [
+      "2′-fucosyllactose",
+      "biomanufacturing",
+      "cell factory",
+      "human milk oligosaccharides",
+      "microbial synthesis"
+    ],
+    "grantAgencies": [
+      "the National Key Research and Development Program of China",
+      "the National Natural Science Foundation of China"
+    ],
+    "language": "chi",
+    "country": "China",
+    "doi": "10.13345/j.cjb.260412",
+    "pmcId": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098924/",
+    "doiUrl": "https://doi.org/10.13345/j.cjb.260412",
+    "pmcUrl": null,
+    "query": "crispr"
+  },
+  {
+    "pmid": "43098912",
+    "title": "[Functional characterization of aldehyde:ferredoxin oxidoreductases in Clostridium ljungdahlii].",
+    "abstract": "To elucidate the functional division of aldehyde: ferredoxin oxidoreductase (AOR) isozymes in the ethanol synthesis of Clostridium ljungdahlii, we employed the CRISPR-Cas9 technology to construct single knockout mutants of aor1, aor2, and aor3 as well as the aor1/aor2 double knockout mutant. The functions of each AOR were systematically elucidated through fermentation experiments with CO as the so...",
+    "journal": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+    "journalAbbrev": "Sheng Wu Gong Cheng Xue Bao",
+    "issn": "1872-2075",
+    "volume": "42",
+    "issue": "11",
+    "pages": "4892-4905",
+    "publicationDate": "2026-11-25",
+    "electronicDate": null,
+    "addedToPubMed": "2026-11-26",
+    "authors": [
+      "Yuanyuan Shi",
+      "Junzhe Zhang",
+      "Zhiqiong Wen",
+      "Mingchi Lai",
+      "Xiaoqing Ma",
+      "Fuli Li"
+    ],
+    "authorCount": 6,
+    "firstAuthor": "Yuanyuan Shi",
+    "lastAuthor": "Fuli Li",
+    "affiliations": [
+      "College of Food Science and Engineering, Ocean University of China, Qingdao 266003, Shandong, China.",
+      "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China.",
+      "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China..",
+      "Shandong Energy Institute, Qingdao 266101, Shandong, China.."
+    ],
+    "publicationTypes": [
+      "English Abstract",
+      "Journal Article"
+    ],
+    "meshTerms": [
+      "Clostridium",
+      "Ethanol",
+      "Fermentation",
+      "Aldehyde Oxidoreductases",
+      "Carbon Monoxide",
+      "Bacterial Proteins",
+      "CRISPR-Cas Systems",
+      "Oxidation-Reduction",
+      "Isoenzymes"
+    ],
+    "keywords": [
+      "CRISPR-Cas9",
+      "Clostridium ljungdahlii",
+      "aldehyde:ferredoxin oxidoreductase",
+      "syngas fermentation"
+    ],
+    "grantAgencies": [
+      "the National Key Research and Development Program of China",
+      "the National Natural Science Foundation of China"
+    ],
+    "language": "chi",
+    "country": "China",
+    "doi": "10.13345/j.cjb.260093",
+    "pmcId": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098912/",
+    "doiUrl": "https://doi.org/10.13345/j.cjb.260093",
+    "pmcUrl": null,
+    "query": "crispr"
+  }
+]
